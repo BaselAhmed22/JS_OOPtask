@@ -3,6 +3,15 @@
 ## 📌 Project Overview
 This project is a comprehensive demonstration of **Advanced JavaScript** and **Object-Oriented Programming (OOP)**. The goal was to build a structured system for an educational environment (Managing Persons, Employees, and Students) while strictly enforcing software design patterns such as **Abstraction**, **Encapsulation**, and **Modular Architecture**.
 
+## 📄 Task Specification (PDF)
+You can view the original task requirements directly below:
+
+<p align="center">
+  <embed src="NodeJs_Task.pdf" width="800px" height="1000px" type="application/pdf">
+</p>
+
+*If the PDF does not display correctly, you can [Download it here](./NodeJs_Task.pdf).*
+
 ---
 
 ## 📝 Theoretical Questions & Answers
